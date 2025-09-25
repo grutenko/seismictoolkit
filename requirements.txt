@@ -1,0 +1,5 @@
+wxpython
+numpy
+matplotlib
+openpyxl
+pandas
